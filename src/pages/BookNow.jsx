@@ -481,7 +481,7 @@ function BookNow() {
                            </p>
                         </div>
 
-                        <div className="flex flex-col min-h-[500px]">
+                        <div className="flex flex-col min-h-125">
                            <div className="flex-1 overflow-y-auto p-6 sm:p-8">
                               {renderStepContent()}
                            </div>
@@ -566,7 +566,7 @@ function BookNow() {
                            {step === 1 && !activeService && t.noSelections}
                         </div>
 
-                        <div className="border-t border-gray-200 p-4 bg-gray-50 flex gap-2">
+                        <div className="border-t border-gray-200 p-4 bg-gray-50 flex flex-col md:flex-row gap-2">
                            <input
                               type="text"
                               placeholder={t.couponPlaceholder}
